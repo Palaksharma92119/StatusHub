@@ -1,0 +1,115 @@
+body{
+    background-color: aliceblue;
+}
+.brand-dot{
+    background-color: #16a34a;
+    height: 10px;
+    width: 10px;
+    display: inline-block;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+.brand{
+    margin-top: 10px;
+    padding: 10px;
+}
+.row{
+   background-color: white;
+   border-bottom:  1px solid rgba(161, 156, 156, 0.33);
+   height: 10vh;
+}
+.row-1{
+    background-color:#025b22ef ;
+    color: white;
+    border-radius: 20px;
+    padding:15px;
+}
+.banner-title{
+    margin-left: 25px;
+}
+.banner-sub{
+    color:#dcfce7; 
+    margin-left: 25px;
+}
+#lower-part-1{
+    background-color:white ;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 5px rgb(69, 106, 75);
+   
+}
+#lower-part-2{
+    background-color:white ;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 5px rgb(69, 106, 75);
+}
+#lower-part-3{
+    background-color:white ;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 5px rgb(69, 106, 75);
+}
+
+  .uptime-strip {
+      display: flex;
+      gap: 2px;
+      margin-bottom: 6px;
+    }
+
+    .uptime-bar {
+      flex: 1;
+      height: 28px;
+      background-color: #22c55e;
+      border-radius: 2px;
+    }
+
+    .uptime-bar.warn {
+         background-color:red ; 
+        }
+    .uptime-bar.down {
+         background-color: orange; 
+        }
+    .uptime-bar.grey {
+         background-color: #e5e7eb; 
+        }
+
+    .uptime-footer {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      color: #9ca3af;
+    }
+
+    .components-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      max-width: 820px;
+      margin: 0 auto 32px auto;
+    }
+
+    .component-card {
+      background-color: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 16px;
+    }
+
+    .component-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .component-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: #111827;
+    }
+    footer{
+        border-top: 1px solid black;
+        padding: 20px;
+        background-color: white;
+    }
